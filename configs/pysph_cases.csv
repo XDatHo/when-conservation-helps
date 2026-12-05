@@ -1,0 +1,10 @@
+# PySPH cross-validation cases (main paper §6.2). Kinematics from the solver decks plate_2/1_plate/plate_1_<case>.k (Velocity, ZXAngle_deg, XYAngle_deg, gap); dt/pfreq/tf from each original run's impact_abstrao.info (jobs in source_job). 1_1 was run with the first scaffold: normal incidence, standoff floor 2*dx (gap empty). Shared constants (geometry, Al-6061) are in scripts/pysph/generate.py. h5part_sha256 = SHA-256 of to_h5part.py's output; regenerated bit-identical to the original runs (2026-12-03).
+case,role,speed_mps,zx_deg,xy_deg,gap_m,dt_s,pfreq,tf_s,source_job,h5part_sha256
+1_1,train,3185.112,0,0,,1e-9,200,1e-5,3269830,ec9c9ed2e87499881cab4eb023406a78f1d7106e7a04cd1aac08520d054db22c
+1_7,train,2096.7906,-10.8559,-25.0225,0.002431,1e-9,200,1e-5,3271488,1aa8625970884dd8546343eb4a8ed54653a4280909baf49a0a992a7c849ade63
+1_18,train,3936.4483,17.1320,2.2083,0.004135,5e-10,400,1e-5,3446532,c3c32f17160f5726cf0d2c1624b03eb5aae898962508bb5d440f3e571014bcd7
+1_21,val+test,4548.6896,17.9902,-19.3147,0.004479,5e-10,400,1e-5,3271489,d3c3b5544e3f9120c68a6ca72ec4301746d4964112580741353ce1cee8d6caef
+1_22,test,3299.3508,5.4412,11.1891,0.005837,5e-10,400,1e-5,3446737,4d0b88198f57c6390114b9a8597ec5a30c01a4617e3b91b0e85f6acbc1bedbd3
+1_23,test,2780.4000,1.0472,-25.8390,0.004594,5e-10,400,1e-5,3446738,17a5430936d351b89465dd000093088886ad7aa13ef70316fab30ac0bd7fa713
+1_24,test,4181.0552,17.8732,-26.9206,0.002166,5e-10,400,1e-5,3446739,74bc37431181123a3e3143c93ea55f6e31365ef968219c956a6fdaceaea33bbb
+1_25,test,3612.9230,5.6661,16.4138,0.004837,5e-10,400,1e-5,3446740,6faedd45404b26bd6ee304e49154caefdde2cda72e5d0910d0c8a3c340be07c6

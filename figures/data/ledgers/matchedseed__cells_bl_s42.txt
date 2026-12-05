@@ -1,0 +1,14 @@
+CELL | bl_s42 | dump_plate_1_21 | kew_cd=3.769 bulk_swd=0.356 cd=12.913 spd_emd_all=15.040 vel_ratio=1.038 ke_drift=+5.9
+CELL | bl_s42 | dump_plate_1_22 | kew_cd=2.565 bulk_swd=0.274 cd=25.309 spd_emd_all=15.587 vel_ratio=1.044 ke_drift=+9.9
+CELL | bl_s42 | dump_plate_1_23 | kew_cd=2.812 bulk_swd=0.325 cd=43.163 spd_emd_all=21.194 vel_ratio=1.084 ke_drift=+16.6
+CELL | bl_s42 | dump_plate_1_24 | kew_cd=4.101 bulk_swd=0.342 cd=11.215 spd_emd_all=16.378 vel_ratio=1.039 ke_drift=+3.1
+CELL | bl_s42 | dump_plate_1_25 | kew_cd=2.896 bulk_swd=0.289 cd=19.139 spd_emd_all=15.590 vel_ratio=1.044 ke_drift=+9.0
+CELL | bl_s42 | dump_plate_2_21 | kew_cd=2.268 bulk_swd=0.505 cd=15.296 spd_emd_all=22.323 vel_ratio=0.867 ke_drift=-2.6
+CELL | bl_s42 | dump_plate_2_22 | kew_cd=2.439 bulk_swd=0.578 cd=19.712 spd_emd_all=22.580 vel_ratio=0.845 ke_drift=-5.4
+CELL | bl_s42 | dump_plate_3_21 | kew_cd=1.752 bulk_swd=0.313 cd=11.213 spd_emd_all=35.389 vel_ratio=0.981 ke_drift=+32.5
+CELL | bl_s42 | dump_plate_3_22 | kew_cd=3.096 bulk_swd=0.473 cd=19.470 spd_emd_all=28.452 vel_ratio=0.922 ke_drift=-3.1
+CELL | bl_s42 | dump_plate_geom_4 | kew_cd=1.536 bulk_swd=0.354 cd=35.465 spd_emd_all=62.801 vel_ratio=1.355 ke_drift=+115.8
+CELL | bl_s42 | dump_plate_geom_39 | kew_cd=1.777 bulk_swd=0.244 cd=64.414 spd_emd_all=73.412 vel_ratio=1.317 ke_drift=+79.3
+CELL | bl_s42 | dump_plate_geom_11 | kew_cd=2.609 bulk_swd=1.729 cd=11.411 spd_emd_all=56.934 vel_ratio=1.502 ke_drift=+71.7
+CELL | bl_s42 | dump_plate_geom_27 | kew_cd=3.406 bulk_swd=0.303 cd=13.436 spd_emd_all=8.496 vel_ratio=0.985 ke_drift=-2.8
+CELL | bl_s42 | dump_plate_geom_38 | kew_cd=3.593 bulk_swd=0.936 cd=10.916 spd_emd_all=9.300 vel_ratio=0.998 ke_drift=+4.4

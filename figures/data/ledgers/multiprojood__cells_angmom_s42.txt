@@ -1,0 +1,1 @@
+CELL | angmom_s42 | mpmp_3 | nproj=3 nplate=3 kew_cd=2.801 bulk_swd=0.187 cd=21.862 spd_emd_all=29.734 vel_ratio=1.181 ke_drift=+4.4

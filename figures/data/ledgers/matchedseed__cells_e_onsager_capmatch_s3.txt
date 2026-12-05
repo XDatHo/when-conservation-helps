@@ -1,0 +1,14 @@
+CELL | e_onsager_capmatch_s3 | dump_plate_1_21 | kew_cd=20.809 bulk_swd=5.535 cd=nan spd_emd_all=123.158 vel_ratio=1.390 ke_drift=-55.3
+CELL | e_onsager_capmatch_s3 | dump_plate_1_22 | kew_cd=12.699 bulk_swd=5.119 cd=nan spd_emd_all=168.668 vel_ratio=1.962 ke_drift=-29.0
+CELL | e_onsager_capmatch_s3 | dump_plate_1_23 | kew_cd=10.214 bulk_swd=4.958 cd=nan spd_emd_all=197.828 vel_ratio=2.366 ke_drift=-4.7
+CELL | e_onsager_capmatch_s3 | dump_plate_1_24 | kew_cd=21.984 bulk_swd=5.952 cd=nan spd_emd_all=139.167 vel_ratio=1.469 ke_drift=-57.2
+CELL | e_onsager_capmatch_s3 | dump_plate_1_25 | kew_cd=15.823 bulk_swd=5.499 cd=nan spd_emd_all=158.998 vel_ratio=1.796 ke_drift=-38.8
+CELL | e_onsager_capmatch_s3 | dump_plate_2_21 | kew_cd=7.388 bulk_swd=4.351 cd=nan spd_emd_all=100.929 vel_ratio=1.502 ke_drift=-21.3
+CELL | e_onsager_capmatch_s3 | dump_plate_2_22 | kew_cd=8.179 bulk_swd=4.584 cd=nan spd_emd_all=89.430 vel_ratio=1.349 ke_drift=-33.2
+CELL | e_onsager_capmatch_s3 | dump_plate_3_21 | kew_cd=2.972 bulk_swd=3.406 cd=nan spd_emd_all=213.420 vel_ratio=2.908 ke_drift=+170.0
+CELL | e_onsager_capmatch_s3 | dump_plate_3_22 | kew_cd=6.849 bulk_swd=3.765 cd=nan spd_emd_all=119.551 vel_ratio=1.806 ke_drift=-40.0
+CELL | e_onsager_capmatch_s3 | dump_plate_geom_4 | kew_cd=2.767 bulk_swd=4.207 cd=nan spd_emd_all=394.781 vel_ratio=4.810 ke_drift=+226.3
+CELL | e_onsager_capmatch_s3 | dump_plate_geom_39 | kew_cd=3.261 bulk_swd=4.061 cd=nan spd_emd_all=856.521 vel_ratio=9.443 ke_drift=+1036.3
+CELL | e_onsager_capmatch_s3 | dump_plate_geom_11 | kew_cd=7.803 bulk_swd=5.282 cd=nan spd_emd_all=70.405 vel_ratio=1.019 ke_drift=-55.4
+CELL | e_onsager_capmatch_s3 | dump_plate_geom_27 | kew_cd=20.417 bulk_swd=6.784 cd=nan spd_emd_all=115.354 vel_ratio=1.265 ke_drift=-58.5
+CELL | e_onsager_capmatch_s3 | dump_plate_geom_38 | kew_cd=17.363 bulk_swd=6.908 cd=nan spd_emd_all=70.556 vel_ratio=1.024 ke_drift=-53.1

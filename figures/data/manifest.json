@@ -1,0 +1,280 @@
+{
+  "data_scaling": {
+    "series": [
+      {
+        "col": "shield",
+        "label": "SHIELD (ours)",
+        "color": "shieldgreen",
+        "mark": "*"
+      },
+      {
+        "col": "gns",
+        "label": "GNS",
+        "color": "baselinered",
+        "mark": "square*"
+      },
+      {
+        "col": "segnn",
+        "label": "SEGNN",
+        "color": "baselineorange",
+        "mark": "triangle*"
+      }
+    ],
+    "plateau": [
+      3.0,
+      3.41
+    ]
+  },
+  "law4x4": {
+    "bars": [
+      {
+        "idx": 0,
+        "label": "TGV (periodic)",
+        "regime": "closed",
+        "ratio": 0.82,
+        "verdict": "HELPS"
+      },
+      {
+        "idx": 1,
+        "label": "RPF (rev.\\ Poiseuille)",
+        "regime": "closed",
+        "ratio": 0.67,
+        "verdict": "HELPS"
+      },
+      {
+        "idx": 2,
+        "label": "drag-TGV (drag sink)",
+        "regime": "open",
+        "ratio": 1.12,
+        "verdict": "HURTS"
+      },
+      {
+        "idx": 3,
+        "label": "DAM2D (gravity+walls)",
+        "regime": "open",
+        "ratio": 1.45,
+        "verdict": "HURTS"
+      }
+    ]
+  },
+  "signflip": {
+    "n_seeds": 12,
+    "on_mean": 3.031,
+    "on_sd": 0.344,
+    "off_mean": 6.125,
+    "off_sd": 1.456,
+    "mwu_p": 7.39602301050679e-07,
+    "det_on": [
+      18,
+      88
+    ],
+    "det_off": [
+      43,
+      84
+    ],
+    "n_rollouts": 172
+  },
+  "conservation_rod": {
+    "series": [
+      {
+        "col": "gtblack",
+        "label": "GT ($\\gamma$-SPH)",
+        "color": "gtblack",
+        "lw": 2.6
+      },
+      {
+        "col": "shieldblue",
+        "label": "SHIELD (momentum)",
+        "color": "shieldblue",
+        "lw": 2.0
+      },
+      {
+        "col": "angmomteal",
+        "label": "+ exact ang. momentum",
+        "color": "angmomteal",
+        "lw": 1.2
+      },
+      {
+        "col": "gnsorange",
+        "label": "GNS",
+        "color": "gnsorange",
+        "lw": 1.1
+      },
+      {
+        "col": "segnnpurple",
+        "label": "SEGNN",
+        "color": "segnnpurple",
+        "lw": 1.1
+      },
+      {
+        "col": "hnnred",
+        "label": "conservative HNN",
+        "color": "hnnred",
+        "lw": 1.1
+      },
+      {
+        "col": "dissipbrown",
+        "label": "dissipative-HNN",
+        "color": "dissipbrown",
+        "lw": 1.1
+      },
+      {
+        "col": "genericpink",
+        "label": "GENERIC/Onsager",
+        "color": "genericpink",
+        "lw": 1.1
+      }
+    ]
+  },
+  "conservation_plate": {
+    "series": [
+      {
+        "col": "gtblack",
+        "label": "GT ($\\gamma$-SPH)",
+        "color": "gtblack",
+        "lw": 2.6
+      },
+      {
+        "col": "shieldblue",
+        "label": "SHIELD (momentum)",
+        "color": "shieldblue",
+        "lw": 2.0
+      },
+      {
+        "col": "angmomteal",
+        "label": "+ exact ang. momentum",
+        "color": "angmomteal",
+        "lw": 1.2
+      },
+      {
+        "col": "gnsorange",
+        "label": "GNS",
+        "color": "gnsorange",
+        "lw": 1.1
+      },
+      {
+        "col": "segnnpurple",
+        "label": "SEGNN",
+        "color": "segnnpurple",
+        "lw": 1.1
+      },
+      {
+        "col": "hnnred",
+        "label": "conservative HNN",
+        "color": "hnnred",
+        "lw": 1.1
+      },
+      {
+        "col": "dissipbrown",
+        "label": "dissipative-HNN",
+        "color": "dissipbrown",
+        "lw": 1.1
+      },
+      {
+        "col": "genericpink",
+        "label": "GENERIC/Onsager",
+        "color": "genericpink",
+        "lw": 1.1
+      }
+    ]
+  },
+  "mushroom": {
+    "series": [
+      {
+        "col": "gt",
+        "label": "GT ($\\gamma$-SPH)",
+        "color": "gtblack",
+        "lw": 2.8,
+        "delta": null
+      },
+      {
+        "col": "shieldblue",
+        "label": "SHIELD (momentum)",
+        "color": "shieldblue",
+        "lw": 2.2,
+        "delta": 0.6
+      },
+      {
+        "col": "angmomteal",
+        "label": "+ exact ang. momentum",
+        "color": "angmomteal",
+        "lw": 1.3,
+        "delta": 1.4
+      },
+      {
+        "col": "gnsorange",
+        "label": "GNS",
+        "color": "gnsorange",
+        "lw": 1.1,
+        "delta": 4.2
+      },
+      {
+        "col": "segnnpurple",
+        "label": "SEGNN",
+        "color": "segnnpurple",
+        "lw": 1.1,
+        "delta": 1.7
+      },
+      {
+        "col": "shieldgreen",
+        "label": "Transolver",
+        "color": "shieldgreen",
+        "lw": 1.1,
+        "delta": 1.0
+      },
+      {
+        "col": "hnnred",
+        "label": "conservative HNN",
+        "color": "hnnred",
+        "lw": 1.1,
+        "delta": 9.0
+      },
+      {
+        "col": "dissipbrown",
+        "label": "dissipative-HNN",
+        "color": "dissipbrown",
+        "lw": 1.1,
+        "delta": 21.9
+      },
+      {
+        "col": "genericpink",
+        "label": "GENERIC/Onsager",
+        "color": "genericpink",
+        "lw": 1.1,
+        "delta": 3.5
+      }
+    ],
+    "gt_cap": 9.5
+  },
+  "gravity": {
+    "energy_series": [
+      {
+        "col": "gt",
+        "label": "GT integrator",
+        "color": "gtblack",
+        "lw": 2.0
+      },
+      {
+        "col": "energy",
+        "label": "energy arm (HNN)",
+        "color": "shieldblue",
+        "lw": 1.8
+      },
+      {
+        "col": "gns",
+        "label": "GNS (free force)",
+        "color": "hnnred",
+        "lw": 1.8
+      }
+    ],
+    "traj_arms": [
+      "energy arm (HNN)",
+      "GNS (free force)"
+    ],
+    "nbody": 6,
+    "drift_pct": {
+      "energy": 1.4,
+      "gns": 24.2
+    }
+  }
+}

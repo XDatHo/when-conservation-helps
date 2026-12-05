@@ -1,0 +1,1 @@
+CELL | onsager_s3 | mpmp_3 | nproj=3 nplate=3 kew_cd=11.166 bulk_swd=3.041 cd=nan spd_emd_all=218.509 vel_ratio=2.704 ke_drift=-6.4
